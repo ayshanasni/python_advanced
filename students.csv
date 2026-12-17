@@ -1,0 +1,31 @@
+StudentID,Name,Gender,Department,Age,City,Marks,Attendance
+101,Alan,M,Logistics,25,Kochi,59,62
+102,Rahul,M,Data Analytics,21,Trivandrum,71,69
+103,Anu,F,Data Science,20,Kannur,64,95
+104,Arun,M,Accounting,21,Kochi,82,96
+105,Fathima,F,Data Analytics,22,Trivandrum,,95
+106,Nikhil,M,Accounting,20,Kannur,48,99
+107,Sneha,F,Data Analytics,22,Thrissur,88,94
+108,Akhil,M,Data Analytics,25,Trivandrum,74,97
+109,Divya,F,Data Science,26,Trivandrum,64,75
+110,Rizwan,M,Data Analytics,21,Calicut,50,
+111,Meera,F,Accounting,23,Kannur,76,81
+112,Vishnu,M,Logistics,26,Trivandrum,83,64
+113,Aisha,F,Accounting,20,,71,70
+114,Joel,M,Data Science,24,Calicut,76,86
+115,Gopika,F,Logistics,19,Kochi,93,95
+116,Sanjay,M,Accounting,24,Trivandrum,,82
+117,Nimisha,F,Logistics,26,Kannur,96,89
+118,Fahad,M,Data Analytics,20,Kochi,62,90
+119,Keerthana,F,Data Science,20,Kochi,91,79
+120,Abhinav,M,Accounting,26,Trivandrum,90,84
+121,Hiba,F,Logistics,24,Kochi,74,82
+122,Rohit,M,Data Science,21,Kannur,52,
+123,Lakshmi,F,Data Analytics,19,Calicut,94,78
+124,Irfan,M,Logistics,21,Calicut,70,85
+125,Anjali,F,Data Analytics,26,Kochi,55,88
+126,Sreejith,M,Data Analytics,25,Kannur,62,68
+127,Neha,F,Logistics,25,,,86
+128,Midhun,M,Data Science,24,Thrissur,59,69
+129,Shifa,F,Data Analytics,20,Calicut,54,74
+130,Kevin,M,Data Science,22,Kochi,76,97

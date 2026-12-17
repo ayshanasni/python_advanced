@@ -1,0 +1,41 @@
+OrderID,OrderDate,Region,Category,Product,Quantity,UnitPrice,Sales
+5001,2026-01-01,North,Stationery,Notebook,11,60,660
+5002,2026-01-02,North,Furniture,Study Table,2,8000,16000
+5003,2026-01-03,East,Furniture,Study Table,3,8000,24000
+5004,2026-01-04,South,Electronics,Laptop,2,45000,90000
+5005,2026-01-05,South,Electronics,Headphones,2,1500,3000
+5006,2026-01-06,North,Stationery,Notebook,40,60,2400
+5007,2026-01-07,,Stationery,Notebook,17,60,1020
+5008,2026-01-08,West,Stationery,Notebook,40,60,2400
+5009,2026-01-09,South,Furniture,Study Table,1,8000,8000
+5010,2026-01-10,West,Furniture,Study Table,1,8000,8000
+5011,2026-01-11,West,Electronics,Laptop,1,45000,45000
+5012,2026-01-12,South,Stationery,Pen Pack,19,120,2280
+5013,2026-01-13,West,Stationery,Pen Pack,19,120,2280
+5014,2026-01-14,West,Electronics,Laptop,,45000,
+5015,2026-01-15,East,Furniture,Office Chair,2,6500,13000
+5016,2026-01-16,West,Furniture,Office Chair,3,6500,19500
+5017,2026-01-17,South,Stationery,Pen Pack,26,120,3120
+5018,2026-01-18,South,Electronics,Laptop,3,45000,135000
+5019,2026-01-19,West,Stationery,Pen Pack,42,120,5040
+5020,2026-01-20,East,Stationery,Notebook,43,60,2580
+5021,2026-02-21,East,Furniture,Office Chair,5,6500,32500
+5022,2026-02-22,South,Electronics,Laptop,2,45000,90000
+5023,2026-02-23,East,Stationery,Notebook,45,60,2700
+5024,2026-02-24,East,Furniture,Study Table,1,8000,8000
+5025,2026-02-25,East,Electronics,Laptop,3,45000,135000
+5026,2026-02-26,East,Electronics,Mobile,4,18000,72000
+5027,2026-02-27,West,Electronics,Headphones,3,1500,4500
+5028,2026-02-28,,Stationery,Pen Pack,38,120,4560
+5029,2026-02-01,North,Stationery,Notebook,43,60,2580
+5030,2026-02-02,West,Stationery,Notebook,38,60,2280
+5031,2026-02-03,South,Furniture,Office Chair,4,6500,26000
+5032,2026-02-04,South,Furniture,Office Chair,2,6500,13000
+5033,2026-02-05,East,Electronics,Laptop,3,45000,135000
+5034,2026-02-06,West,Electronics,Mobile,,18000,
+5035,2026-02-07,West,Furniture,Office Chair,4,6500,26000
+5036,2026-02-08,South,Stationery,Notebook,35,60,2100
+5037,2026-02-09,West,Electronics,Mobile,2,18000,36000
+5038,2026-02-10,South,Stationery,Pen Pack,42,120,5040
+5039,2026-02-11,North,Furniture,Study Table,2,8000,16000
+5040,2026-02-12,East,Furniture,Office Chair,3,6500,19500
